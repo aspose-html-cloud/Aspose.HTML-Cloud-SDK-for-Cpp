@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>Aspose.Html-Cloud.Cpp</id>
-    <version>26.8.1</version>
+    <version>26.12.1</version>
     <title>Aspose.Html.Cloud</title>
     <authors>Aspose</authors>
     <owners>Aspose</owners>
@@ -14,7 +14,7 @@
     <description>Aspose HTML SDK for C++ is a programming SDK that allows software developers to manipulate and convert HTML documents from within their own applications. A Wrapper of RESTful APIs, Aspose HTML SDK for C++ speeds up HTML programming and conversion.
 Aspose Html SDK for C++ is a cross-platform C++ library that enables your applications to perform a great range of html document processing tasks. With Aspose.Html C++ you can load, save and convert html, epub, mhtml, md documents between the following formats: PDF, XPS, DOCX, MD, JPG, GIF, BMP, PDF, TIFF, WEBP, MHTML. Vectorize images to SVG format.</description>
     <summary>SDK for conversion HTML, Markdown, MHTML, SVG and EPUB documents to PDF, XPS, DOCX, and image formats. Tracing images to SVG format.</summary>
-    <releaseNotes>Release of Aspose HTML SDK for .CPP SDK (v.26.8.1) - Added WebP image format support, resolution option for image output, and PdfMetadata support for PDF output. Aspose HTML SDK for C++ is a programming SDK that allows software developers to manipulate and convert HTML documents from within their own applications. A Wrapper of RESTful APIs, Aspose HTML SDK for C++ speeds up HTML programming and conversion.
+    <releaseNotes>Release of Aspose HTML SDK for .CPP SDK (v.26.12.1) - Fixed storage output paths: a result saved to storage now keeps the requested folder (e.g. "Folder/out.pdf" no longer ends up in a temporary "&lt;guid&gt;/out.pdf" folder). The path returned for a storage result may now start with "/". Aspose HTML SDK for C++ is a programming SDK that allows software developers to manipulate and convert HTML documents from within their own applications. A Wrapper of RESTful APIs, Aspose HTML SDK for C++ speeds up HTML programming and conversion.
 Aspose Html SDK for C++ is a cross-platform C++ library that enables your applications to perform a great range of html document processing tasks. With Aspose.Html C++ you can load, save and convert html. markdown, mhtml, and epub documents between the following formats: PDF, XPS, DOCX, MD, JPG, GIF, BMP, PDF, TIFF, WEBP, MHTML. Vectorize images to SVG format.
 
 Aspose Html SDK for C++ is well documented to help you create your solutions on different platforms.

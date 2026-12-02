@@ -18,7 +18,7 @@
 
 .EXAMPLE
     .\sign.ps1                       # version taken from aspose.html.cloud.nuspec
-    .\sign.ps1 -Version 26.8.1
+    .\sign.ps1 -Version 26.12.1
 #>
 param(
     [string]$Version,

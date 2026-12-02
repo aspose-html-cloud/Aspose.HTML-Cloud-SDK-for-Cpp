@@ -24,7 +24,7 @@ nuget.exe pack .\aspose.html.cloud.nuspec -OutputDirectory . -BasePath .
 
 ```powershell
 .\sign.ps1                 # version is read from aspose.html.cloud.nuspec
-# or: .\sign.ps1 -Version 26.8.1
+# or: .\sign.ps1 -Version 26.12.1
 ```
 
 The script temporarily switches the CodeSignTool timestamper to `http://timestamp.digicert.com`

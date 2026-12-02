@@ -3,7 +3,7 @@
 AsposeHtml - the C++ library for the Aspose.HTML Cloud API Reference
 
 - API version: 4.0
-- Package version: 26.8.1
+- Package version: 26.12.1
 
 ## Installation
 
@@ -12,7 +12,7 @@ Get ready package or build from source.
 ### Install from command line
 
 ```code
-PM> NuGet\Install-Package Aspose.Html-Cloud.Cpp -Version 26.8.1
+PM> NuGet\Install-Package Aspose.Html-Cloud.Cpp -Version 26.12.1
 ```
 
 ### Load from git
