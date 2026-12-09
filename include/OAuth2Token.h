@@ -25,6 +25,8 @@ namespace com {
 				utility::string_t get_time_refr_min();
 				utility::string_t get_token_type();
 				int get_expires_in();
+				// HTTP status of the last token request; 0 when no answer was received.
+				int get_status_code();
 
 			private:
 				utility::string_t read_response_body(web::http::http_response response);
@@ -35,7 +37,8 @@ namespace com {
 				utility::string_t m_issued;
 				utility::string_t m_time_refr_min;
 				utility::string_t m_token_type;
-				int m_expires_in;
+				int m_expires_in = 0;
+				int m_status_code = 0;
 
 			};
 		}

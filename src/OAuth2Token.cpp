@@ -50,6 +50,7 @@ namespace com {
 				return client.request(request).then([=](web::http::http_response response)
 				{
 					int status = response.status_code();
+					m_status_code = status;
 
 					if (status == 200) {
 						utility::string_t target = read_response_body(response);
@@ -98,6 +99,11 @@ namespace com {
 			utility::string_t OAuth2Token::get_token_type()
 			{
 				return m_token_type;
+			}
+
+			int OAuth2Token::get_status_code()
+			{
+				return m_status_code;
 			}
 
 			int OAuth2Token::get_expires_in()
