@@ -49,6 +49,7 @@
   <ItemGroup>
     <ClCompile Include="gtest\gtest-all.cc" />
     <ClCompile Include="gtest_main.cc" />
+    <ClCompile Include="TestAccessToken.cpp" />
     <ClCompile Include="JsonTests.cpp" />
     <ClCompile Include="TestFromSVGConversionApi.cpp" />
     <ClCompile Include="TestHtmlConversionApi.cpp" />
